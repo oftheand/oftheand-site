@@ -216,7 +216,7 @@
           <a class="btn dark" href="https://shop.oftheand.com" target="_blank" rel="noopener">Shop the drop ↗</a>
         </div>
         <div class="hero-meta">
-          <span>UPDATED DAILY</span><span>REAL, CHECKABLE STORIES</span><span>TEES $28 · HOODIES $48</span><span>S–2XL</span>
+          <span>UPDATED DAILY</span><span>REAL, CHECKABLE STORIES</span><span>TEES $17–$23 · HOODIES $28</span><span>S–2XL</span>
         </div>
       </div>
       <div class="hero-art">
@@ -413,11 +413,11 @@
         '</div>' +
         '<div class="p-buy">' +
           '<div class="garment-row"><span class="row-label">GARMENT</span>' +
-            '<button class="pill g-pill" data-price="28" data-label="Tee" data-url="' + p.teeUrl + '" aria-pressed="true">Tee — $28</button>' +
-            '<button class="pill g-pill" data-price="48" data-label="Hoodie" data-url="' + p.hoodieUrl + '" aria-pressed="false">Hoodie — $48</button>' +
+            '<button class="pill g-pill" data-price="17" data-label="Tee" data-url="' + p.teeUrl + '" aria-pressed="true">Tee — $17</button>' +
+            '<button class="pill g-pill" data-price="28" data-label="Hoodie" data-url="' + p.hoodieUrl + '" aria-pressed="false">Hoodie — $28</button>' +
           '</div>' +
           '<div class="buy-row">' +
-            '<div class="price">$28<small class="price-sub">TEE · BLACK OR WHITE · S–2XL · PRINTED TO ORDER</small></div>' +
+            '<div class="price">$17<small class="price-sub">TEE · BLACK OR WHITE · S–2XL · PRINTED TO ORDER</small></div>' +
             '<a class="btn primary buy-btn" href="' + p.teeUrl + '" target="_blank" rel="noopener">Buy in the shop \u2197</a>' +
           '</div>' +
           '<p class="buy-note">Goes straight to this shirt in the shop — pick black or white and your size (S–2XL) there and check out. The panda prints small over the heart. Printed to order, so allow a few days to ship.</p>' +
@@ -428,7 +428,7 @@
     var priceEl = card.querySelector('.price');
     var subEl = card.querySelector('.price-sub');
     var buyBtn = card.querySelector('.buy-btn');
-    var state = { price: 28, garment: 'Tee', url: p.teeUrl };
+    var state = { price: 17, garment: 'Tee', url: p.teeUrl };
     function render(){
       priceEl.firstChild.nodeValue = '$' + state.price;
       subEl.textContent = (state.garment + ' \u00B7 BLACK OR WHITE \u00B7 S\u20132XL \u00B7 PRINTED TO ORDER').toUpperCase();
@@ -605,7 +605,7 @@
         '</div>' +
         '<div class="p-buy">' +
           '<div class="buy-row">' +
-            '<div class="price">$28<small>TEE \u00B7 S\u20132XL \u00B7 PRINTED TO ORDER</small></div>' +
+            '<div class="price">$23<small>TEE \u00B7 S\u20132XL \u00B7 PRINTED TO ORDER</small></div>' +
             '<a class="btn primary" href="' + p.url + '" target="_blank" rel="noopener">Buy in the shop \u2197</a>' +
           '</div>' +
           '<p class="buy-note">Goes straight to this shirt in the shop \u2014 pick your color and your size (S\u20132XL) there and check out. His face sits small on the front left chest, in the polo spot; the full scene prints big on the back. Printed to order, so allow a few days to ship.</p>' +
