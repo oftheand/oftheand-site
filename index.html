@@ -136,11 +136,6 @@
   .featured-links a{font-family:"IBM Plex Mono",monospace;font-size:.76rem;font-weight:600;letter-spacing:.04em;text-decoration:none;border:2.5px solid var(--line);padding:9px 13px;background:var(--bg)}
   .featured-links a:hover{background:var(--ink);color:var(--bg)}
   .weird-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .file-filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
-  .filter-pill{border-radius:999px;border:2.5px solid #111111;background:#FAF3E3;color:#111111;font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;letter-spacing:.06em;padding:9px 16px;cursor:pointer;min-height:40px}
-  .filter-pill:hover{border-color:#C1272D;color:#C1272D}
-  .filter-pill[aria-pressed="true"]{background:#111111;color:#FAF3E3;border-color:#111111}
-  .filter-pill[aria-pressed="true"]:hover{color:#FAF3E3}
   .wcard{border:3px solid var(--line);background:var(--surface);box-shadow:var(--card-shadow);padding:22px;display:flex;flex-direction:column;gap:10px}
   .wcard .wdate{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:600;letter-spacing:.14em;background:var(--tape);color:#141310;border:2px solid var(--line);padding:6px 10px;width:fit-content}
   .wcard h3{margin:2px 0 0;font-size:1.25rem;font-weight:900;line-height:1.1;text-transform:uppercase;color:var(--ink)}
@@ -261,47 +256,40 @@
           <span class="verdict">THE VERDICT → DAY 90. STILL CALM. STILL GOT THE LANTERN LIT.</span>
         </div>
       </article>
-      <div class="file-filters" role="group" aria-label="Filter stories by category">
-        <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">All Files</button>
-        <button class="filter-pill" type="button" data-filter="military" aria-pressed="false">Military &amp; Government</button>
-        <button class="filter-pill" type="button" data-filter="ufo" aria-pressed="false">UFO / UAP</button>
-        <button class="filter-pill" type="button" data-filter="space" aria-pressed="false">Space</button>
-        <button class="filter-pill" type="button" data-filter="cryptids" aria-pressed="false">Cryptids &amp; Weird</button>
-      </div>
       <div class="weird-grid">
-        <article class="wcard" data-category="military">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — CENTCOM / UKMTO</span>
           <h3>TANKERS ARE EXPLODING IN THE STRAIT OF HORMUZ</h3>
           <p>Sunday, U.S. Central Command released the video: an American aircraft blowing up an Iranian drone boat in the strait — one the IRGC had just launched to lay sea mines, destroyed before a single mine hit the water. Then the Revolutionary Guard navy announced two oil tankers struck naval mines and exploded off Oman's Khasab port — one a supertanker carrying over 2 million barrels of crude, trying to slip out on a southern route Iran never approved.</p>
           <p>Iran's army tells a different story about that same morning: the American strike hit a fishing boat off Sirik with three people aboard — two hospitalized, the owner missing. The independent trackers split the difference: UKMTO logged tankers and a tug hit by unknown projectiles on November 27, 28, and 30 — no casualties, no pollution — and shipping incidents in the strait are at wartime highs, 35+ in October and 22+ in November, some ships hit more than once. The IRGC's mine claims are not independently confirmed.</p>
           <p>Then Tuesday came: a third tanker caught fire, and oil jumped more than 4%. Source: CENTCOM / UKMTO / Tasnim, Nov 29–Dec 1, 2026.</p>
         </article>
-        <article class="wcard" data-category="military">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — TASNIM / FOX NEWS</span>
           <h3>IRAN JUST UNVEILED A KNOCKOFF OF AMERICA'S SWITCHBLADE DRONE</h3>
           <p>Saturday in Mashhad, Iran's Revolutionary Guard Aerospace Force rolled out its newest drones — and one of them looks very familiar: their own state media compared it to the American Switchblade 300. The lineup: the Sayeh interceptor, the Qasedak one-way attack drone, the Switchblade look-alike, and a knockoff of the U.S. ScanEagle — three to four types Iran claims it now produces en masse, fed by Chinese components and scattered factories that are hard to shut down.</p>
           <p>Cameron Chell, CEO of drone maker Draganfly, told Fox News Digital: “Those things are troop killers. Those things are armor killers” — small suicide drones are how Ukraine held off larger Russian formations, and how Iran would stop any land incursion. His caveat: copying the airframe is the easy part — most of the magic is the software, the autonomy, the cameras, and whether the radios can be jammed. And the timing: the unveiling came one day before CENTCOM destroyed an Iranian mine-laying sea drone in the Strait of Hormuz.</p>
           <p>One more thread nobody can agree on: a Washington Post report alleged Iranian forces used seized Starlink equipment to support attacks on U.S. installations — Tehran's foreign ministry called seized gear “lawful spoils,” SpaceX rejected the report, and President Trump said Iranian access was “possible.” Source: Tasnim / Fox News Digital, Dec 1, 2026.</p>
         </article>
-        <article class="wcard" data-category="military">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — CNN</span>
           <h3>IRAN JUST PUT AMERICA'S DATA CENTERS ON A TARGET LIST</h3>
           <p>Mohsen Rezaei — secretary of Iran's Supreme National Security Council, the top of Tehran's war room — sat down with CNN and said the quiet part out loud. If the U.S. restarts the war, Iran's response won't stop at military bases. The targets are already picked: the AI data centers U.S. companies are building across the Gulf, American oil companies, and communications infrastructure.</p>
           <p>His words: "The heart of the US economy is now right under our feet." And what he says happens next: "The greatest economic crisis of the century will then begin in the US, one even worse than the 1929 crisis" — a massive collapse of the U.S. capital market, with not a single American family's investments left unaffected. He also confirmed he received a letter from Vice President JD Vance seeking to restart negotiations — and chose not to answer it. And Tehran, he says, has prepared itself to break the U.S. maritime blockade it calls an act of war. Source: CNN, November 30, 2026.</p>
         </article>
-        <article class="wcard" data-category="space">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — MAIL ONLINE</span>
           <h3>SETI FLAGS 25 MYSTERY SIGNALS</h3>
           <p>The SETI Institute and Breakthrough Listen flagged 25 narrow, drifting radio 'signals of interest' from the Allen Telescope Array in Northern California, watching the anti-solar point — the spot from which someone could watch Earth cross the Sun (Mail Online reporting, via the Believe Daily Brief, Dec 1, 2026). Nobody is calling it contact: all 10 sky positions are queued for follow-up, and most past candidates turned out to be human interference.</p>
           <span class="verdict">Pandemik has the headphones on and the dial locked. If anybody answers, he hears it first.</span>
         </article>
-        <article class="wcard" data-category="space">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — SMITHSONIAN MAGAZINE</span>
           <h3>EARTH'S TINY SECOND MOON LEAVES DECEMBER 7</h3>
           <p>2026 QQ8, a natural rock only about six feet across captured by Earth's gravity in April, is about to slip away — orbital work by Fedorets and colleagues puts the end of its 225-day capture on December 7, 2026, and calls it the first observed example of a 'maximum lunation' orbit predicted in 1878 (Smithsonian Magazine; Donga Science, Dec 1, 2026). It poses no danger — a rock that small would burn up in the atmosphere.</p>
           <span class="verdict">Seven and a half months of company, and it never even said goodbye. Pandemik is waving anyway.</span>
         </article>
-        <article class="wcard" data-category="cryptids">
+        <article class="wcard">
           <span class="wdate">DECEMBER 1, 2026 — WEST VIRGINIA DMV</span>
           <h3>WEST VIRGINIA PUT ITS MONSTERS ON A LICENSE PLATE — 3,000+ SOLD</h3>
           <p>West Virginia's Division of Motor Vehicles says its new Cryptids scenic plate — Mothman, the Flatwoods Monster, Bigfoot, Sheepsquatch, Batboy, the Veggie Man, the Webster County Werewolf, the Ogua and the Grafton Monster, designed by the late artist Jesse Corlis — sold more than 3,000 plates since going on sale November 2, and $25 collector sample plates are now available online to anyone (West Virginia DMV).</p>
@@ -646,23 +634,6 @@
     container.appendChild(card);
   });
 
-})();
-</script>
-<script>
-(function(){
-  // Daily File category filter — pills above the story grid
-  var pills = document.querySelectorAll('.filter-pill');
-  var cards = document.querySelectorAll('.weird-grid .wcard');
-  pills.forEach(function(pill){
-    pill.addEventListener('click', function(){
-      pills.forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-      pill.setAttribute('aria-pressed','true');
-      var f = pill.getAttribute('data-filter');
-      cards.forEach(function(card){
-        card.style.display = (f === 'all' || card.getAttribute('data-category') === f) ? '' : 'none';
-      });
-    });
-  });
 })();
 </script>
 <script>
